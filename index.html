@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FocusFluff</title>
+  <meta name="description" content="FocusFluff — gentle, cute productivity space for students and planners." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='60' font-size='60' text-anchor='middle'%3E%F0%9F%92%95%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading screen -->
+  <div id="loader" class="loader">
+    <div class="cup-spin" aria-hidden="true">☕</div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">☕</div>
+      <div class="title">FocusFluff</div>
+    </div>
+    <nav class="nav">
+      <a href="#home" data-target="home" class="nav-link active">Home</a>
+      <a href="#pomodoro" data-target="pomodoro" class="nav-link">Pomodoro</a>
+      <a href="#todo" data-target="todo" class="nav-link">To‑Do</a>
+      <a href="#timetable" data-target="timetable" class="nav-link">Timetable</a>
+      <a href="#about" data-target="about" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <div class="mascot" title="FocusFluff">☕</div>
+
+  <main class="main">
+    <section id="home" class="section section-home active">
+      <div class="container">
+        <h1>FocusFluff</h1>
+        <p class="tagline">Slowly and gently ☕</p>
+      </div>
+    </section>
+
+    <section id="pomodoro" class="section section-pomodoro">
+      <div class="container">
+        <h2>Pomodoro Timer</h2>
+        <div class="pomodoro-card">
+          <div class="timer-display" id="timer-display">25:00</div>
+          <div class="controls">
+            <div class="modes">
+              <button class="mode active" data-min="25" data-type="focus">Focus</button>
+              <button class="mode" data-min="5" data-type="short">Short Break</button>
+              <button class="mode" data-min="15" data-type="long">Long Break</button>
+            </div>
+            <div class="buttons">
+              <button id="start-btn" class="btn primary">Start</button>
+              <button id="pause-btn" class="btn" disabled>Pause</button>
+              <button id="reset-btn" class="btn">Reset</button>
+            </div>
+            <div class="session-info">
+              <label>Sessions completed: <span id="sessions">0</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="todo" class="section section-todo">
+      <div class="container">
+        <h2>To‑Do List</h2>
+        <div class="todo-card">
+          <form id="todo-form" class="todo-form">
+            <input id="todo-input" placeholder="Add a new task and press Enter" autocomplete="off">
+          </form>
+          <ul id="todo-list" class="todo-list"></ul>
+          <div class="todo-actions">
+            <button id="clear-done" class="btn">Clear done</button>
+            <button id="clear-all" class="btn">Clear all</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timetable" class="section section-timetable">
+      <div class="container">
+        <h2>Timetable</h2>
+        <div class="timetable-card">
+          <div class="timetable-grid" id="timetable-grid"></div>
+          <div class="tt-actions">
+            <button id="reset-tt" class="btn">Reset Timetable</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-about">
+      <div class="container">
+        <h2>About</h2>
+        <p>FocusFluff is a calm, pastel-themed productivity web app designed to help students and planners build gentle routines. No personal data is collected — everything is saved locally on your device.</p>
+        <footer class="footer">Made with 💙 by Falak</footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
